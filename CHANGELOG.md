@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.12.2](https://github.com/agentclientprotocol/codex-acp/compare/v2.12.1...v2.12.2) (2026-11-26)
+
+
+### Bug Fixes
+
+* publish session titles during the first turn ([#811](https://github.com/agentclientprotocol/codex-acp/issues/811)) ([08746f8](https://github.com/agentclientprotocol/codex-acp/commit/08746f8ace76bb43b1f8cd15beeb253f1b33b924))
+
 ## [2.12.1](https://github.com/agentclientprotocol/codex-acp/compare/v2.12.0...v2.12.1) (2026-11-26)
 
 
